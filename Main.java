@@ -187,6 +187,8 @@ public class Main {
         System.out.println("Completed records: "
                 + restaurantSystem.getCompletedOrderCount());
 
+        restaurantSystem.displayOrders();
+
         // Sort the active orders by order time, from oldest to newest.
         System.out.println("\nActive orders sorted by waiting time (oldest first):");
 

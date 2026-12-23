@@ -328,6 +328,44 @@ Completion Time: 10000
 --------------------
 Completed records: 2
 
+Active Orders:
+Order ID: 405
+Customer: Can
+Table: 5
+Number of items: 2
+Order time: 6000
+--------------------
+Order ID: 406
+Customer: Elif
+Table: 6
+Number of items: 3
+Order time: 3000
+--------------------
+Order ID: 407
+Customer: Ahmet
+Table: 7
+Number of items: 1
+Order time: 9000
+--------------------
+Order ID: 408
+Customer: Ece
+Table: 8
+Number of items: 2
+Order time: 4000
+--------------------
+Order ID: 409
+Customer: Mert
+Table: 9
+Number of items: 4
+Order time: 8000
+--------------------
+Order ID: 410
+Customer: Selin
+Table: 10
+Number of items: 1
+Order time: 1500
+--------------------
+
 Active orders sorted by waiting time (oldest first):
 Order ID: 410
 Customer: Selin

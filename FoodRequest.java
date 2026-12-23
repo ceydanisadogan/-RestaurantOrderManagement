@@ -3,10 +3,10 @@ public class FoodRequest {
     // These variables store the order ID, number of food items requested, and request time.
     private int orderId;
     private int foodRequestCount;
-    private int requestTime;
+    private long requestTime;
 
     // This constructor sets the information for a new food request.
-    public FoodRequest(int orderId, int foodRequestCount, int requestTime) {
+    public FoodRequest(int orderId, int foodRequestCount, long requestTime) {
         this.orderId = orderId;
         this.foodRequestCount = foodRequestCount;
         this.requestTime = requestTime;
@@ -23,7 +23,7 @@ public class FoodRequest {
     }
 
     // This method returns the request time.
-    public int getRequestTime() {
+    public long getRequestTime() {
         return requestTime;
     }
 
